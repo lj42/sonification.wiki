@@ -13,6 +13,8 @@ After you have the Anaconda installed, you should have access to:
 
 ## Sonic Pi
 
-[Sonic Pi](https://sonic-pi.net/) is an environment for live-coding music. We will be using it to make music! 
+Sonic Pi is an environment for live-coding music. We will be using it to make music! 
+
+The [Sonic Pi](https://sonic-pi.net/) website has instructions on how to install it for Windows and Mac. If you use Linux, take follow the instructions on the [Codelectron tutorial](http://codelectron.com/play-music-with-python-and-sonic-pi/).
 
 
