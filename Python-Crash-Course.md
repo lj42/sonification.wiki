@@ -38,9 +38,18 @@ The string `'Hello World'` is now assigned to the variable `greeting`. If you ru
 
 To check the data type of a variable, use the `type()` function. If you run `type(greeting)`, you Python will return `'str'`, indicating that it is a string.
 
+**Comments** in Python begin with `#`. Everything coming after `#` are for human eyes only -- the Python interpreter will ignore it. This allows you to write notes to yourself directly in-line with the code. For example:
+```python
+# This is a print statement
+print('Hello World')
+```
+Python will ignore your comment about how this is a print statement. If `#` isn't there, Python will raise an error. 
+
 ### Python Data Structures
 
 The most basic way to store data that you want to manipulate in Python is in a variable. But for more sophisticated tasks, you will need to use more sophisticated data structures. 
+
+**MORE CONTENT!!!!!**
 
 ## NumPy and pandas
 NumPy and pandas are packages that effectively transform Python into a full-fledged statistical programming environment. Thus, they are heavily relied upon by data scientists.
@@ -51,9 +60,4 @@ import numpy as np
 import pandas as pd
 ```
 
-## Sonic Pi
-
-Make sure that you have the Sonic Pi up and running. Then import all the things from the package `python-sonic`:
-```python
-from psonic import *
-```
+**MORE CONTENT!!!!!**
