@@ -13,3 +13,6 @@ After you have the Anaconda installed, you should have access to:
 
 ## Sonic Pi
 
+[Sonic Pi](https://sonic-pi.net/) is an environment for live-coding music. We will be using it to make music! 
+
+
