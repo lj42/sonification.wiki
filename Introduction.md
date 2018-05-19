@@ -8,7 +8,7 @@ It's so natural, we tend to forget that visualization is a relatively new techni
 
 But what about exploring data with the other senses? After all, we have five of them...
 
-When statistical information was largely transmitted through printed media (_e.g._ books, newspapers, magazines), it made sense that sight was the only sense we could exploit perform data analysis. But with the advent of computers, software, and the Internet, sound is becoming a viable way to explore and present data as well. 
+When statistical information was largely transmitted through printed media (_e.g._ books, newspapers, magazines), it made sense that sight was the only sense could be exploited to perform data analysis. But with the advent of computers, software, and the Internet, sound is becoming a viable way to explore and present data as well. 
 
 ## The Cocktail Party Effect
 
