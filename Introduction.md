@@ -10,4 +10,6 @@ But what about exploring data with the other senses? After all, we have five of 
 
 When statistical information is largely transmitted through printed media (_e.g._ books, newspapers, magazines), it makes sense that sight is the only sense we can exploit to explore and understand data. But with the advent of computers, software, and the Internet, sound is becoming a viable way to explore and present data as well. 
 
+## The Cocktail Party Effect
+
 ## Varieties of Sonification
