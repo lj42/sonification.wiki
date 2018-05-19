@@ -9,5 +9,7 @@ If prompted, make sure that you are installing some version of Python 3 (prefera
 After you have the Anaconda installed, you should have access to:
 * **[Python 3](https://en.wikipedia.org/wiki/Python_(programming_language))** - The programming language we will be working with.
 * **[Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter)** - A notebook interface that allows us to write and execute code in an interactive manner, while incorporating best practices of literate programming.
-* **Common numerical computing packages for Python** - Such as [NumPy](https://en.wikipedia.org/wiki/NumPy), [pandas](https://en.wikipedia.org/wiki/Pandas_(software)).
+* **Common numerical computing packages for Python** - Such as [NumPy](https://en.wikipedia.org/wiki/NumPy), [pandas](https://en.wikipedia.org/wiki/Pandas_(software)), etc.
+
+## Sonic Pi
 
