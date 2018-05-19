@@ -12,4 +12,6 @@ When statistical information is largely transmitted through printed media (_e.g.
 
 ## The Cocktail Party Effect
 
+The advantages of employing our auditory capabilities to data exploration becomes more apparent when we consider the ["cocktail party effect"](https://en.wikipedia.org/wiki/Cocktail_party_effect). 
+
 ## Varieties of Sonification
