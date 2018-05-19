@@ -22,7 +22,7 @@ Programming involves telling your computer how to manipulate data. For example, 
 ```python
 2 + 5
 ```
-It will take two pieces of data -- the integers `2`, and `5` --  and add them together to produce the integer `7`. 
+It will take two pieces of data -- the integers `2` and `5` --  and add them together to produce the integer `7`. 
 
 Data in Python can come in several different types. The most common ones are:
 * **Integers** - Numbers with no decimal places, such as `2`, `3`, or `500`
