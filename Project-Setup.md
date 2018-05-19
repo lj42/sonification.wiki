@@ -11,7 +11,7 @@ After you have the Anaconda installed, you should have access to:
 * **[Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter)** - A notebook interface that allows us to write and execute code in an interactive manner, while incorporating best practices of literate programming.
 * **Common numerical computing packages for Python** - Such as [NumPy](https://en.wikipedia.org/wiki/NumPy), [pandas](https://en.wikipedia.org/wiki/Pandas_(software)), etc.
 
-## Sonic Pi
+## Sonic Pi Setup
 
 Sonic Pi is an environment for live-coding music. We will be using it to make music! 
 
