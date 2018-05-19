@@ -17,4 +17,5 @@ Sonic Pi is an environment for live-coding music. We will be using it to make mu
 
 The [Sonic Pi](https://sonic-pi.net/) website has instructions on how to install it for Windows and Mac. If you use Linux, take follow the instructions on the [Codelectron tutorial](http://codelectron.com/play-music-with-python-and-sonic-pi/).
 
+You will need the Python package `python-sonic` to send commands to Sonic Pi via Python. 
 
