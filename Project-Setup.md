@@ -21,4 +21,7 @@ You will need the Python package `python-sonic` to interact with Sonic Pi via Py
 ```
 conda install python-sonic
 ```
-
+If you didn't install Python via the Anaconda distribution, try installing this Python package by executing:
+```
+pip install python-sonic
+```
