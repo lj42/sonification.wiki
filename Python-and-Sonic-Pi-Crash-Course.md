@@ -10,6 +10,8 @@ Let's start writing some code in Python.
 
 _Make sure that you are using Python 3, because general support for Python 2 will end in 2020. Many data science packages have already dropped support for Python 2 in favor of Python 3._
 
+### The very basics
+
 As is custom in programming, the first thing you learn in any programming language is how to print the string "Hello World". In Python, you execute:
 ```python
 print('Hello World')
@@ -20,15 +22,38 @@ Programming involves telling your computer how to manipulate data. For example, 
 ```python
 2 + 5
 ```
-It takes two pieces of data, the integers `2`, and `5`, and adds them together to produce the integer `7`. 
+It will take two pieces of data -- the integers `2`, and `5` --  and add them together to produce the integer `7`. 
 
 Data in Python can come in several different types. The most common ones are:
-* Integers - Numbers with no decimal places, such as `2`, `3`, or `500`
-* Floats - Numbers with decimal places, such as `1.5` or `5.0`.
-* Strings - A sequence of text characters, such as `'Hello World'` or `"ITS A TRAP!"`. Notice that strings are always wrapped by quotations marks. These can be single (`'`) or double (`"`) quotation marks, but the your string must end with the same quotation marks. 
-* Booleans - A `True` or a `False`. Notice that, in Python, `True` and `False` utilize Title case.
+* **Integers** - Numbers with no decimal places, such as `2`, `3`, or `500`
+* **Floats** - Numbers with decimal places, such as `1.5` or `5.0`.
+* **Strings** - A sequence of text characters, such as `'Hello World'` or `"ITS A TRAP!"`. Notice that strings are always wrapped by quotations marks. These can be single (`'`) or double (`"`) quotation marks, but the your string must end with the same quotation marks. 
+* **Booleans** - A `True` or a `False`. Notice that, in Python, `True` and `False` utilize title case.
+
+In programming, you can take a piece of data and store it in a **variable**. When a variable is created, it is stored in your computer's memory, and can be retrieved and reused for the duration of your Python session. The assignment operator to create variables in Python is `=`. For example:
+```python
+greeting = 'Hello World'
+```
+The string `'Hello World'` is now assigned to the variable `greeting`. If you run `print(greeting)`, Python will return `'Hello World'`.
+
+To check the data type of a variable, use the `type()` function. If you run `type(greeting)`, you Python will return `'str'`, indicating that it is a string.
+
+### Python Data Structures
+
+The most basic way to store data that you want to manipulate in Python is in a variable. But for more sophisticated tasks, you will need to use more sophisticated data structures. 
 
 ## NumPy and pandas
+NumPy and pandas are packages that effectively transform Python into a full-fledged statistical programming environment. Thus, they are heavily relied upon by data scientists.
 
+You will need to import both. Run:
+```python
+import numpy as np
+import pandas as pd
+```
 
 ## Sonic Pi
+
+Make sure that you have the Sonic Pi up and running. Then import all the things from the package `python-sonic`:
+```python
+from psonic import *
+```
