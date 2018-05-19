@@ -2,7 +2,7 @@ To conduct data analysis using sonification techniques, you will need to have a 
 
 ## Python Setup
 
-Programming in this project will be carried out via Python -- a general-purpose programming language that has an extensive data science ecosystem. To make sure that you have Python as well as most of the common data science libraries, I recommend installing the Anaconda Distribution. You can do so at: https://www.anaconda.com/distribution/ 
+Programming in this project will be carried out via Python -- a general-purpose programming language that has an extensive data science ecosystem. To make sure that you have Python as well as most of the common data science libraries, I recommend installing the [Anaconda Distribution](https://www.anaconda.com/distribution/). 
 
 If prompted, make sure that you are installing some version of Python 3 (preferable Python 3.6 or higher). This is because Python 2 has an end-of-life date of 2020, after which it will no longer be supported.
 
