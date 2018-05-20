@@ -30,7 +30,7 @@ Data in Python can come in several different types. The most common ones are:
 * **Strings** - A sequence of text characters, such as `'Hello World'` or `"ITS A TRAP!"`. Notice that strings are always wrapped by quotations marks. These can be single (`'`) or double (`"`) quotation marks, but the your string must end with the same quotation marks. 
 * **Booleans** - A `True` or a `False`. Notice that, in Python, `True` and `False` utilize title case.
 
-In programming, you can take a piece of data and store it in a **variable**. When a variable is created, it is stored in your computer's memory, and can be retrieved and reused for the duration of your Python session. The assignment operator to create variables in Python is `=`. For example:
+In programming, you can take a piece of data and assign it to a **variable**. When a variable is created, it is stored in your computer's memory, and can be retrieved and reused for the duration of your Python session. The assignment operator to create variables in Python is `=`. For example:
 ```python
 greeting = 'Hello World'
 ```
