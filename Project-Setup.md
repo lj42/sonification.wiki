@@ -2,7 +2,7 @@ To conduct data analysis using sonification techniques, you will need to have a 
 
 ## Python Setup
 
-Programming in this project will be carried out via Python -- a general-purpose programming language that has an extensive data science ecosystem. To make sure that you have Python as well as most of the common data science libraries, I recommend installing the [Anaconda Distribution](https://www.anaconda.com/distribution/). 
+Programming in this project will be carried out via Python -- a general-purpose programming language that has an extensive data science ecosystem. To make sure that you have Python as well as the most popular data science libraries, I recommend installing the [Anaconda Distribution](https://www.anaconda.com/distribution/). 
 
 If prompted to choose a version of Python, make sure that you are installing some version of Python 3 (preferable Python 3.6 or higher). This is because Python 2 has an end-of-life date of 2020, after which it will no longer be supported.
 
@@ -13,11 +13,11 @@ After you have the Anaconda installed, you should have access to:
 
 ## Sonic Pi Setup
 
-Sonic Pi is an environment for live-coding music. We will be using it to make music! 
+Sonic Pi is an environment for live-coding music. We will be using it to sonify our data! 
 
-The [Sonic Pi](https://sonic-pi.net/) website has instructions on how to install it for Windows and Mac. If you use Linux, take follow the instructions on the [Codelectron tutorial](http://codelectron.com/play-music-with-python-and-sonic-pi/).
+The [Sonic Pi](https://sonic-pi.net/) website has instructions on how to install it for Windows and Mac. If you use Linux, follow the instructions on the [Codelectron tutorial](http://codelectron.com/play-music-with-python-and-sonic-pi/).
 
-You will need the Python package `python-sonic` to interact with Sonic Pi via Python. To do so, open up your command terminal and execute:
+You will need the Python package python-sonic to interact with Sonic Pi via Python. To do so, open up your command terminal and execute:
 ```
 conda install python-sonic
 ```
