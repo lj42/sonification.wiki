@@ -10,7 +10,7 @@ play(75)
 ```
 You should hear Sonic Pi play MIDI note 72, followed by half a second of rest, followed by MIDI note 75.
 
-While this may seem trivial, it opens up the possibility for using sound to perform analysis. To illustrate this, let's create a sequence of random numbers. The code below randomly generates a list of 30 numbers, using a Normal distribution with mean of 0 and standard deviation of 1. 
+While this may seem trivial, it opens up the possibility for using sound to perform data analysis. To illustrate this, let's create a sequence of random numbers. The code below randomly generates a list of 30 numbers, using a Normal distribution with mean of 0 and standard deviation of 1. 
 ```python
 ## Make a list of random numbers based on Normal distribution
 
