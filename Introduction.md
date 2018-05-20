@@ -14,4 +14,8 @@ When statistical information was largely transmitted through printed media (_e.g
 
 The advantage of using our auditory capabilities for data exploration becomes apparent when we consider the ["cocktail party effect"](https://en.wikipedia.org/wiki/Cocktail_party_effect). This is the term that researchers use to describe the fact that, when we are in a noisy environment, we have the ability to tune in and focus on a specific sound. This is what allows us to hold a conversation with someone in the middle of a crowded cocktail party. It is also what allows us to pick out the sounds of individual instruments while listening to an orchestra. 
 
+**MORE CONTENT!!!!!**
+
 ## Varieties of Sonification
+
+**MORE CONTENT!!!!!**
