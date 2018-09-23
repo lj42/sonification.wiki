@@ -24,6 +24,7 @@ For example if something scores '1' in blacklist that will come up as 1 then thi
 **Sonification method** 
 
 Score '0' in all columns: alternate between stable state A and stable state B
+_the reason for 2x stable state sound files is that otherwise I believe us puny humans will simply consign the sound to background and then not notice if it changes_
 
 Score '1' in any of the following columns: 
 
@@ -38,5 +39,4 @@ Anomaly-sshscan: a one-shot 'Ding' from Red. If Anomaly-sshscan=1, state goes di
 As part of the exercise 1min realtime = 0.375sec for musical purposes making a BPM of 90, around about the tempo of slow hiphop / R&B music. 90BPM would mean the loops will fit together perfectly.
 
 **_THIS IS A DRAFT PLEASE HACK_**
-
 
