@@ -11,6 +11,8 @@ The plan is to play different music to denote how the attack is playing out.
 **Sound files:**
 `STATE (LOOPS) : Stable / Monitoring/ Yellow / Red
 DING (ONESHOTS): Ding Stable, Ding Monitoring, Ding Yellow, Ding Red`
+Monitoring == green 
+_(I can't remember if my naming convention for the sound files is consistent, so Monitoring is also green)_ 
 
 **data**
 Header Row is as follows: 
@@ -26,6 +28,7 @@ For example if something scores '1' in blacklist this can trigger a state change
 **Sonification method** 
 
 Score '0' in all columns: alternate between states `stable A` and `stable B`
+
 _the reason for 2x stable state sound files is that otherwise I believe us puny humans will simply consign the sound to background and then not notice if it changes_
 
 Score '1' in any column changes loop from `stable` to `monitoring` : 
