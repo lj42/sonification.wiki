@@ -30,21 +30,28 @@ _the reason for 2x stable state sound files is that otherwise I believe us puny 
 
 Score '1' in any column changes loop from `stable` to `monitoring` : 
 
-Blacklist: a simple state change from `stable` to `yellow` attack and then back to `monitoring` if blacklist goes back to zero and nothing else is happening
+Blacklist: a simple state change from `stable` to `yellow` attack and then back to `green` if `blacklist` returns back to 0 and nothing else is happening:
+
 i.e. 
 when Blacklist = 1, state goes from `stable` to `monitoring`.
 when Blacklist = 0, state returns to `stable` unless unless there are other anomalies listed below.
 
-`Anomaly-spam`: a one-shot `Ding` notice that there's something up. When `Anomaly-spam` = 1 and `Blacklist` = 1, state loop goes from `Green` to `Yellow`. If `Blacklist` = 0, these `Dings` become `green`
+`Anomaly-spam`: a one-shot `Ding` notice that there's something up. 
+When `Anomaly-spam` = 1 and `Blacklist` = 1, state loop goes from `Green` to `Yellow`. 
+If `Blacklist` = 0, these `Dings` become `green`
 
-`Anomaly-sshscan`: a one-shot `Ding` from `Red`. 
-i.e. If `Anomaly-sshscan` = 1, state goes directly `Red`, regardless of other data. 
+If `Anomaly-sshscan`= 1 this merits a one-shot `Ding` from `Red` and `state` goes to `Red` as well, 
+_I've chosen this to be the critical point where human really needs to know there is an attack going and it's time to fix it, not just be aware of it. In practice they might intervene at `yellow` - but you get the idea, and this is our first alpha_
+ 
+So If `Anomaly-sshscan` = 1, state goes directly `Red`, regardless of other data. 
 5mins after `Anomaly-sshscan` = 0, `Ding` goes `Yellow`. 
 10 mins after `Anomaly-sshscan` = 0, `Ding` goes `green`.
 
-As part of the exercise let 1min realtime = 0.375se for musical purposes 
+As part of the exercise let 1min realtime = 0.375se (this is for musical purposes)
+ 
 This means we read a new row every 0.375 seconds which will make a BPM of 90
-_This is around about the tempo of slow hiphop / R&B music. _
+
+_This is around about the tempo of slow hiphop / R&B music. In later versions we can be more specific as to genre and preferences of user. but in the first instance we need to just get this thing working the way I'm imagining in my head _
 
 90BPM would mean the loops will fit together perfectly.
 
