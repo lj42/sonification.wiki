@@ -14,8 +14,20 @@ When statistical information was largely transmitted through printed media (_e.g
 
 The advantage of using our auditory capabilities for data exploration becomes apparent when we consider the ["cocktail party effect"](https://en.wikipedia.org/wiki/Cocktail_party_effect). This is the term that researchers use to describe the fact that, when we are in a noisy environment, we have the ability to tune in and focus on a specific sound. This is what allows us to hold a conversation with someone in the middle of a crowded cocktail party. It is also what allows us to pick out the sounds of individual instruments while listening to an orchestra. 
 
-**MORE CONTENT!!!!!**
+*MORE CONTENT!!! -> what kind of things would you like to add here? -LJ
 
 ## Varieties of Sonification
 
-**MORE CONTENT!!!!!**
+LJ ADDS -> here are some ideas, if this isn't right LMK
+
+Currently our program does phase 1
+* PHASE 1 Historical Data triggers pre-recorded audio
+* PHASE 2 Historical Data influences audio by following certain rules
+* PHASE 3 Historical Data translates to audio by following certain rules
+* PHASE 4 as for previous phases but with realtime data (Woah!!)
+
+Some examples 
+* plot points on a graph can translate to a particular note
+* ranges can translate to musical intervals (LJ: I'll shortly make a little video to explain what I mean)
+* critical thresholds can trigger audio samples
+<- LJ adds: does all this make sense to data science people?
