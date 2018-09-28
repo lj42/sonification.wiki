@@ -1,3 +1,9 @@
+> _"Music is the pleasure the human mind experiences from counting without being aware that it is counting."_
+> 
+> -- Gottfried Leibniz
+
+**Sonification** is the use of sound to represent and display data. 
+
 Let's talk about sonification, why it's interesting, and how it can add value to the data analysis workflow. 
 
 ## Exploring Data with the Senses
